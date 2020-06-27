@@ -1,1 +1,1 @@
-# Blog
+# Digital Idea
